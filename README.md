@@ -1,6 +1,6 @@
 # OPAT 前端（GitHub Pages）
 
-Release R64（v2.50）Build `02f142f79ecaa8aa`
+Release R66（v2.52）Build `b3e0536cef1f1ec7`
 
 這個資料夾就是整個網頁。它不含任何資料、名單或密鑰；資料全在院方的 Google 試算表（控制台），由 Apps Script 後端讀寫。
 
